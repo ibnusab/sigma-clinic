@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom smooth transitions and animations */
+html {
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  scroll-behavior: smooth;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html.dark, .dark html {
+  background-color: #0f172a;
+}
+
+/* Base dark mode reset */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #0f172a;
+  color: #f1f5f9;
+}
+
+/* Ensure white background containers inside dark mode adapt beautifully */
+.dark .bg-white {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+/* Ensure light gray backgrounds adapt nicely in dark mode */
+.dark .bg-slate-50, 
+.dark .bg-slate-50\/50, 
+.dark .bg-slate-50\/30,
+.dark .bg-slate-100\/50,
+.dark .bg-slate-50\/20,
+.dark .bg-slate-50\/10 {
+  background-color: #0f172a !important;
+}
+
+/* Ensure tables, borders, and dividers align perfectly */
+.dark .border-slate-100, 
+.dark .border-slate-50, 
+.dark .border-slate-150, 
+.dark .border-slate-200,
+.dark .border-slate-200\/50,
+.dark .border-slate-300\/50,
+.dark .divide-slate-100 > * {
+  border-color: #334155 !important;
+}
+
+/* Text color contrast adaptations */
+.dark .text-slate-900,
+.dark .text-slate-800,
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: #f1f5f9 !important;
+}
+
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+.dark tr:hover {
+  background-color: rgba(15, 23, 42, 0.3) !important;
+}
+
+/* Input, select and textarea form controls */
+.dark input, 
+.dark select, 
+.dark textarea {
+  background-color: #0f172a !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+.dark input:focus, 
+.dark select:focus, 
+.dark textarea:focus {
+  border-color: #3b82f6 !important;
+  outline: none;
+}
+
+.dark select option {
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+/* Interactive custom card rules */
+.stat-card {
+  background: white;
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -1px rgba(0,0,0,0.03);
+  border: 1px solid #e2e8f0;
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 20px -3px rgba(37, 99, 235, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  border-color: rgba(37, 99, 235, 0.25);
+}
+
+.dark .stat-card {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.25);
+}
+
+.dark .stat-card:hover {
+  border-color: rgba(96, 165, 250, 0.35);
+  box-shadow: 0 12px 20px -3px rgba(96, 165, 250, 0.12);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+

@@ -1,0 +1,653 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "username": "admin",
+      "name": "Hendra Wijaya, S.Kom",
+      "role": "Admin",
+      "email": "admin@sigmaclinic.com",
+      "phone": "081234567890",
+      "passwordHash": "admin123",
+      "createdAt": "2026-01-10T08:00:00Z",
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&h=150&q=80"
+    },
+    {
+      "id": "usr_doc1",
+      "username": "budi",
+      "name": "Dr. Budi Santoso, Sp.PD",
+      "role": "Dokter",
+      "email": "budi.santoso@sigmaclinic.com",
+      "phone": "082134567891",
+      "passwordHash": "budi123",
+      "createdAt": "2026-01-15T09:00:00Z",
+      "photo": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=150&h=150&q=80"
+    },
+    {
+      "id": "usr_doc2",
+      "username": "siti",
+      "name": "Dr. Siti Aminah, Sp.A",
+      "role": "Dokter",
+      "email": "siti.aminah@sigmaclinic.com",
+      "phone": "083134567892",
+      "passwordHash": "siti123",
+      "createdAt": "2026-01-20T10:00:00Z",
+      "photo": "https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&w=150&h=150&q=80"
+    },
+    {
+      "id": "usr_doc3",
+      "username": "laila",
+      "name": "Dr. Laila Fitri, Sp.OG",
+      "role": "Dokter",
+      "email": "laila.fitri@sigmaclinic.com",
+      "phone": "084134567893",
+      "passwordHash": "laila123",
+      "createdAt": "2026-02-01T11:00:00Z",
+      "photo": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=150&h=150&q=80"
+    },
+    {
+      "id": "usr_pas1",
+      "username": "ahmad",
+      "name": "Ahmad Fauzi",
+      "role": "Pasien",
+      "email": "ahmad.fauzi@gmail.com",
+      "phone": "085134567894",
+      "passwordHash": "ahmad123",
+      "createdAt": "2026-02-15T14:00:00Z",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80"
+    },
+    {
+      "id": "usr_pas2",
+      "username": "maria",
+      "name": "Maria Veronica",
+      "role": "Pasien",
+      "email": "maria.veronica@gmail.com",
+      "phone": "086134567895",
+      "passwordHash": "maria123",
+      "createdAt": "2026-02-18T15:30:00Z",
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80"
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc_1",
+      "userId": "usr_doc1",
+      "name": "Dr. Budi Santoso, Sp.PD",
+      "nip": "198205102010121001",
+      "poliId": "pol_2",
+      "specialization": "Spesialis Penyakit Dalam",
+      "phone": "082134567891",
+      "email": "budi.santoso@sigmaclinic.com",
+      "status": "Aktif",
+      "photo": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=150&h=150&q=80"
+    },
+    {
+      "id": "doc_2",
+      "userId": "usr_doc2",
+      "name": "Dr. Siti Aminah, Sp.A",
+      "nip": "198509142012042002",
+      "poliId": "pol_3",
+      "specialization": "Spesialis Kesehatan Anak",
+      "phone": "083134567892",
+      "email": "siti.aminah@sigmaclinic.com",
+      "status": "Aktif",
+      "photo": "https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&w=150&h=150&q=80"
+    },
+    {
+      "id": "doc_3",
+      "userId": "usr_doc3",
+      "name": "Dr. Laila Fitri, Sp.OG",
+      "nip": "198811232015032001",
+      "poliId": "pol_4",
+      "specialization": "Spesialis Kebidanan & Kandungan",
+      "phone": "084134567893",
+      "email": "laila.fitri@sigmaclinic.com",
+      "status": "Aktif",
+      "photo": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=150&h=150&q=80"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat_1",
+      "userId": "usr_pas1",
+      "name": "Ahmad Fauzi",
+      "rmNumber": "RM-0001",
+      "dob": "1995-04-12",
+      "gender": "Laki-laki",
+      "phone": "085134567894",
+      "email": "ahmad.fauzi@gmail.com",
+      "address": "Jl. Merdeka No. 45, Jakarta Selatan",
+      "bloodType": "O",
+      "qrCode": "RM-0001",
+      "createdAt": "2026-02-15T14:00:00Z"
+    },
+    {
+      "id": "pat_2",
+      "userId": "usr_pas2",
+      "name": "Maria Veronica",
+      "rmNumber": "RM-0002",
+      "dob": "1998-09-24",
+      "gender": "Perempuan",
+      "phone": "086134567895",
+      "email": "maria.veronica@gmail.com",
+      "address": "Apartemen Kebagusan City Unit 12B, Jakarta",
+      "bloodType": "AB",
+      "qrCode": "RM-0002",
+      "createdAt": "2026-02-18T15:30:00Z"
+    }
+  ],
+  "polis": [
+    {
+      "id": "pol_1",
+      "name": "Poli Umum",
+      "description": "Pelayanan pemeriksaan kesehatan umum dan konsultasi medis dasar.",
+      "room": "Ruang Melati 101",
+      "status": "Aktif"
+    },
+    {
+      "id": "pol_2",
+      "name": "Poli Penyakit Dalam",
+      "description": "Spesialisasi diagnosis dan penanganan non-bedah organ dalam.",
+      "room": "Ruang Mawar 102",
+      "status": "Aktif"
+    },
+    {
+      "id": "pol_3",
+      "name": "Poli Anak (Pediatri)",
+      "description": "Pelayanan kesehatan bayi, anak-anak, dan remaja.",
+      "room": "Ruang Tulip 103",
+      "status": "Aktif"
+    },
+    {
+      "id": "pol_4",
+      "name": "Poli Kebidanan & Kandungan (Obgyn)",
+      "description": "Pelayanan kehamilan, persalinan, dan organ reproduksi.",
+      "room": "Ruang Kenanga 104",
+      "status": "Aktif"
+    },
+    {
+      "id": "pol_5",
+      "name": "Poli Gigi & Mulut",
+      "description": "Perawatan kesehatan gigi, penambalan, pencabutan, dan estetika.",
+      "room": "Ruang Flamboyan 105",
+      "status": "Aktif"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "sch_1",
+      "doctorId": "doc_1",
+      "day": "Senin",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "quota": 15
+    },
+    {
+      "id": "sch_2",
+      "doctorId": "doc_1",
+      "day": "Rabu",
+      "startTime": "13:00",
+      "endTime": "17:00",
+      "quota": 15
+    },
+    {
+      "id": "sch_3",
+      "doctorId": "doc_1",
+      "day": "Jumat",
+      "startTime": "08:00",
+      "endTime": "12:00",
+      "quota": 10
+    },
+    {
+      "id": "sch_4",
+      "doctorId": "doc_2",
+      "day": "Selasa",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "quota": 20
+    },
+    {
+      "id": "sch_5",
+      "doctorId": "doc_2",
+      "day": "Kamis",
+      "startTime": "09:00",
+      "endTime": "13:00",
+      "quota": 20
+    },
+    {
+      "id": "sch_6",
+      "doctorId": "doc_3",
+      "day": "Senin",
+      "startTime": "13:00",
+      "endTime": "16:00",
+      "quota": 12
+    },
+    {
+      "id": "sch_7",
+      "doctorId": "doc_3",
+      "day": "Rabu",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "quota": 12
+    },
+    {
+      "id": "sch_8",
+      "doctorId": "doc_3",
+      "day": "Sabtu",
+      "startTime": "08:00",
+      "endTime": "11:00",
+      "quota": 8
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt_1",
+      "appointmentNumber": "APT-20260710-001",
+      "patientId": "pat_1",
+      "poliId": "pol_2",
+      "doctorId": "doc_1",
+      "date": "2026-07-10",
+      "complaint": "Sering merasa haus, cepat lelah, sering buang air kecil di malam hari.",
+      "queueNumber": 1,
+      "status": "Selesai"
+    },
+    {
+      "id": "apt_2",
+      "appointmentNumber": "APT-20260712-001",
+      "patientId": "pat_2",
+      "poliId": "pol_3",
+      "doctorId": "doc_2",
+      "date": "2026-07-12",
+      "complaint": "Anak demam naik turun sudah 3 hari, nafsu makan berkurang.",
+      "queueNumber": 1,
+      "status": "Selesai"
+    },
+    {
+      "id": "apt_3",
+      "appointmentNumber": "APT-20260715-001",
+      "patientId": "pat_1",
+      "poliId": "pol_2",
+      "doctorId": "doc_1",
+      "date": "2026-07-15",
+      "complaint": "Kontrol gula darah dan konsultasi hasil lab.",
+      "queueNumber": 1,
+      "status": "Selesai"
+    },
+    {
+      "id": "apt_4",
+      "appointmentNumber": "APT-20260717-001",
+      "patientId": "pat_2",
+      "poliId": "pol_4",
+      "doctorId": "doc_3",
+      "date": "2026-07-17",
+      "complaint": "Konsultasi kandungan rutin trimester pertama.",
+      "queueNumber": 1,
+      "status": "Selesai"
+    },
+    {
+      "id": "apt_5",
+      "appointmentNumber": "APT-20260720-001",
+      "patientId": "pat_1",
+      "poliId": "pol_2",
+      "doctorId": "doc_1",
+      "date": "2026-07-20",
+      "complaint": "Nyeri lambung parah disertai mual dan muntah.",
+      "queueNumber": 1,
+      "status": "Menunggu"
+    },
+    {
+      "id": "apt_6",
+      "appointmentNumber": "APT-20260720-002",
+      "patientId": "pat_2",
+      "poliId": "pol_3",
+      "doctorId": "doc_2",
+      "date": "2026-07-20",
+      "complaint": "Imunisasi campak dan batuk pilek ringan.",
+      "queueNumber": 2,
+      "status": "Menunggu"
+    }
+  ],
+  "examinations": [
+    {
+      "id": "exm_1",
+      "appointmentId": "apt_1",
+      "date": "2026-07-10",
+      "doctorId": "doc_1",
+      "patientId": "pat_1",
+      "complaint": "Sering merasa haus, cepat lelah, sering buang air kecil di malam hari.",
+      "diagnosis": "Diabetes Melitus Tipe 2 (E11)",
+      "tension": "130/80 mmHg",
+      "weight": 76,
+      "height": 172,
+      "temp": 36.6,
+      "actions": "Cek Gula Darah Sewaktu (GDS), Edukasi Diet",
+      "notes": "GDS hasil: 245 mg/dL. Kurangi makanan manis, konsumsi karbohidrat kompleks. Kontrol 5 hari lagi."
+    },
+    {
+      "id": "exm_2",
+      "appointmentId": "apt_2",
+      "date": "2026-07-12",
+      "doctorId": "doc_2",
+      "patientId": "pat_2",
+      "complaint": "Anak demam naik turun sudah 3 hari, nafsu makan berkurang.",
+      "diagnosis": "Faringitis Akut (J02.9)",
+      "tension": "100/70 mmHg",
+      "weight": 18,
+      "height": 110,
+      "temp": 38.5,
+      "actions": "Pemberian obat pereda demam dan antibiotik",
+      "notes": "Banyak minum air hangat, istirahat cukup, hindari gorengan dan es."
+    },
+    {
+      "id": "exm_3",
+      "appointmentId": "apt_3",
+      "date": "2026-07-15",
+      "doctorId": "doc_1",
+      "patientId": "pat_1",
+      "complaint": "Kontrol gula darah dan konsultasi hasil lab.",
+      "diagnosis": "Diabetes Melitus Tipe 2 Terkontrol (E11.9)",
+      "tension": "125/75 mmHg",
+      "weight": 75.5,
+      "height": 172,
+      "temp": 36.4,
+      "actions": "Evaluasi terapi obat",
+      "notes": "Gula darah puasa (GDP) 115 mg/dL, HbA1c 6.8%. Teruskan Metformin."
+    },
+    {
+      "id": "exm_4",
+      "appointmentId": "apt_4",
+      "date": "2026-07-17",
+      "doctorId": "doc_3",
+      "patientId": "pat_2",
+      "complaint": "Konsultasi kandungan rutin trimester pertama.",
+      "diagnosis": "Kehamilan Normal Trimester I (O12)",
+      "tension": "110/70 mmHg",
+      "weight": 54,
+      "height": 158,
+      "temp": 36.5,
+      "actions": "USG Kandungan, Pemberian vitamin asam folat",
+      "notes": "Janin tunggal, hidup, denyut jantung janin normal 142 bpm. Usia kehamilan 9 minggu."
+    }
+  ],
+  "medicines": [
+    {
+      "id": "med_1",
+      "code": "OBT-0001",
+      "name": "Paracetamol 500mg",
+      "category": "Analgesik & Antipiretik",
+      "stock": 250,
+      "price": 5000,
+      "expiryDate": "2028-05-20",
+      "supplier": "PT. Kimia Farma",
+      "minStock": 20,
+      "status": "Aktif"
+    },
+    {
+      "id": "med_2",
+      "code": "OBT-0002",
+      "name": "Amoxicillin 500mg",
+      "category": "Antibiotik",
+      "stock": 120,
+      "price": 12000,
+      "expiryDate": "2027-10-15",
+      "supplier": "PT. Kalbe Farma",
+      "minStock": 15,
+      "status": "Aktif"
+    },
+    {
+      "id": "med_3",
+      "code": "OBT-0003",
+      "name": "Cefixime 100mg",
+      "category": "Antibiotik",
+      "stock": 80,
+      "price": 25000,
+      "expiryDate": "2027-12-01",
+      "supplier": "PT. Sanbe Farma",
+      "minStock": 10,
+      "status": "Aktif"
+    },
+    {
+      "id": "med_4",
+      "code": "OBT-0004",
+      "name": "Cetirizine 10mg",
+      "category": "Antihistamin",
+      "stock": 300,
+      "price": 4500,
+      "expiryDate": "2028-03-10",
+      "supplier": "PT. Dexa Medica",
+      "minStock": 30,
+      "status": "Aktif"
+    },
+    {
+      "id": "med_5",
+      "code": "OBT-0005",
+      "name": "Omeprazole 20mg",
+      "category": "Anti-Asam Lambung",
+      "stock": 150,
+      "price": 8000,
+      "expiryDate": "2028-01-18",
+      "supplier": "PT. Kalbe Farma",
+      "minStock": 20,
+      "status": "Aktif"
+    },
+    {
+      "id": "med_6",
+      "code": "OBT-0006",
+      "name": "Metformin 500mg",
+      "category": "Antidiabetes",
+      "stock": 180,
+      "price": 6000,
+      "expiryDate": "2028-06-30",
+      "supplier": "PT. Kimia Farma",
+      "minStock": 15,
+      "status": "Aktif"
+    },
+    {
+      "id": "med_7",
+      "code": "OBT-0007",
+      "name": "Atorvastatin 20mg",
+      "category": "Antihiperlipidemia",
+      "stock": 100,
+      "price": 18000,
+      "expiryDate": "2027-11-22",
+      "supplier": "PT. Sanbe Farma",
+      "minStock": 10,
+      "status": "Aktif"
+    },
+    {
+      "id": "med_8",
+      "code": "OBT-0008",
+      "name": "Obat Batuk Hitam (OBH) Sirup",
+      "category": "Ekspektoran",
+      "stock": 5,
+      "price": 15000,
+      "expiryDate": "2027-08-05",
+      "supplier": "PT. Indofarma",
+      "minStock": 10,
+      "status": "Aktif"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "rx_1",
+      "examinationId": "exm_1",
+      "date": "2026-07-10",
+      "patientId": "pat_1",
+      "doctorId": "doc_1",
+      "status": "Diserahkan",
+      "items": [
+        {
+          "id": "rxd_1",
+          "medicineId": "med_6",
+          "medicineName": "Metformin 500mg",
+          "dosage": "2 x 1 tablet (Sesudah Makan)",
+          "qty": 10
+        }
+      ]
+    },
+    {
+      "id": "rx_2",
+      "examinationId": "exm_2",
+      "date": "2026-07-12",
+      "patientId": "pat_2",
+      "doctorId": "doc_2",
+      "status": "Diserahkan",
+      "items": [
+        {
+          "id": "rxd_2",
+          "medicineId": "med_1",
+          "medicineName": "Paracetamol 500mg",
+          "dosage": "3 x 1/2 tablet (Jika Demam)",
+          "qty": 10
+        },
+        {
+          "id": "rxd_3",
+          "medicineId": "med_2",
+          "medicineName": "Amoxicillin 500mg",
+          "dosage": "3 x 1/2 tablet (Habiskan)",
+          "qty": 15
+        }
+      ]
+    },
+    {
+      "id": "rx_3",
+      "examinationId": "exm_3",
+      "date": "2026-07-15",
+      "patientId": "pat_1",
+      "doctorId": "doc_1",
+      "status": "Diserahkan",
+      "items": [
+        {
+          "id": "rxd_4",
+          "medicineId": "med_6",
+          "medicineName": "Metformin 500mg",
+          "dosage": "2 x 1 tablet (Sesudah Makan)",
+          "qty": 30
+        }
+      ]
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_1",
+      "invoiceNumber": "INV-20260710-0001",
+      "appointmentId": "apt_1",
+      "subtotal": 150000,
+      "discount": 15000,
+      "tax": 13500,
+      "total": 148500,
+      "method": "Cash",
+      "status": "Lunas",
+      "date": "2026-07-10T11:30:00Z"
+    },
+    {
+      "id": "pay_2",
+      "invoiceNumber": "INV-20260712-0001",
+      "appointmentId": "apt_2",
+      "subtotal": 180000,
+      "discount": 0,
+      "tax": 18000,
+      "total": 198000,
+      "method": "QRIS",
+      "status": "Lunas",
+      "date": "2026-07-12T10:45:00Z"
+    },
+    {
+      "id": "pay_3",
+      "invoiceNumber": "INV-20260715-0001",
+      "appointmentId": "apt_3",
+      "subtotal": 280000,
+      "discount": 20000,
+      "tax": 26000,
+      "total": 286000,
+      "method": "Transfer",
+      "status": "Lunas",
+      "date": "2026-07-15T10:15:00Z"
+    },
+    {
+      "id": "pay_4",
+      "invoiceNumber": "INV-20260717-0001",
+      "appointmentId": "apt_4",
+      "subtotal": 350000,
+      "discount": 0,
+      "tax": 35000,
+      "total": 385000,
+      "method": "QRIS",
+      "status": "Lunas",
+      "date": "2026-07-17T14:50:00Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_1784562227568",
+      "userId": "usr_pas1",
+      "username": "ahmad",
+      "role": "Pasien",
+      "action": "Login Sukses",
+      "details": "Ahmad Fauzi berhasil masuk.",
+      "timestamp": "2026-07-20T15:43:47.568Z"
+    },
+    {
+      "id": "log_1784562148287",
+      "userId": "usr_admin",
+      "username": "admin",
+      "role": "Admin",
+      "action": "Login Sukses",
+      "details": "Hendra Wijaya, S.Kom berhasil masuk.",
+      "timestamp": "2026-07-20T15:42:28.287Z"
+    },
+    {
+      "id": "log_1",
+      "userId": "usr_admin",
+      "username": "admin",
+      "role": "Admin",
+      "action": "Inisialisasi Sistem",
+      "details": "Database berhasil diinisialisasi dengan data awal.",
+      "timestamp": "2026-07-10T08:00:00Z"
+    },
+    {
+      "id": "log_2",
+      "userId": "usr_admin",
+      "username": "admin",
+      "role": "Admin",
+      "action": "Login Sukses",
+      "details": "Admin login ke sistem.",
+      "timestamp": "2026-07-20T06:50:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_1",
+      "userId": "All",
+      "title": "Pemeliharaan Sistem",
+      "message": "Sistem Sigma Clinic akan dinonaktifkan sementara pada hari Minggu pukul 23:00 - 01:00 untuk backup berkala.",
+      "type": "Warning",
+      "isRead": false,
+      "createdAt": "2026-07-18T10:00:00Z"
+    },
+    {
+      "id": "ntf_2",
+      "userId": "usr_doc1",
+      "title": "Jadwal Hari Ini",
+      "message": "Anda memiliki 3 antrian pemeriksaan aktif untuk Poli Penyakit Dalam hari ini.",
+      "type": "Info",
+      "isRead": false,
+      "createdAt": "2026-07-20T06:00:00Z"
+    },
+    {
+      "id": "ntf_3",
+      "userId": "usr_pas1",
+      "title": "Pembayaran Diterima",
+      "message": "Invoice INV-20260715-0001 telah berhasil dilunasi. Terima kasih.",
+      "type": "Success",
+      "isRead": false,
+      "createdAt": "2026-07-15T10:20:00Z"
+    }
+  ],
+  "settings": {
+    "clinicName": "SIGMA CLINIC",
+    "address": "Jl. Boulevard Raya Blok KL No. 24, Kelapa Gading, Jakarta Utara",
+    "phone": "021-45892011",
+    "email": "info@sigmaclinic.com",
+    "logoText": "SIGMA CLINIC"
+  }
+}

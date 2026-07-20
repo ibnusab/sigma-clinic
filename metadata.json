@@ -1,0 +1,6 @@
+{
+  "name": "SIGMA CLINIC",
+  "description": "Sistem Informasi Manajemen Klinik / Rumah Sakit Profesional dengan multi-role dashboard (Admin, Dokter, Pasien), modul pendaftaran, pemeriksaan, rekam medis, antrian, resep, pembayaran, dan laporan lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
